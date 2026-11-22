@@ -12,6 +12,7 @@
 | 📍 **[[Geolocation Tracking]]** | Track the target's precise GPS location via the browser Geolocation API |
 | 🖥️ **[[Device Fingerprinting]]** | Collect browser fingerprints, screen resolution, OS, hardware, timezone, and language |
 | 🔀 **[[MITM Proxy Mode]]** | Transparent relay (live MITM proxy) with session hijacking and credential interception |
+| 🔤 **[[Homograph Domain Generator]]** | IDN homograph and typosquatting domain generator with RDAP availability checking |
 
 ## Getting Started
 
@@ -34,6 +35,7 @@ php run-local.php    # → http://localhost:2525 (admin / admin)
 - [[Device Fingerprinting]] — browser and device information collection
 - [[MITM Proxy Mode]] — live transparent proxy with session extraction
 - [[Server Deployment]] — production HTTPS setup with nginx and systemd
+- [[Homograph Domain Generator]] — IDN homograph and lookalike domain generator
 - [[FAQ]] — common questions and troubleshooting
 
 ## How It Works

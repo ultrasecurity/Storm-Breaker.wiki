@@ -11,6 +11,9 @@
 - [[Device Fingerprinting]]
 - [[MITM Proxy Mode]]
 
+**Reconnaissance**
+- [[Homograph Domain Generator]]
+
 **Deployment**
 - [[Server Deployment]]
 
